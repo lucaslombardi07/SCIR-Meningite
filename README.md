@@ -4,8 +4,8 @@
   <!-- Espaço para o GIF da simulação -->
   <img src="simulacao.gif" alt="Demonstração da simulação SCIRD" width="800"/>
 </p>
-
----
+<p><a href="ScientificReport_SCIR_Meningite.pdf">- Artigo</a></p>
+<p><a href="sim_meningite_ac.py">- Script da simulação</a></p>
 
 ## Visão geral
 
